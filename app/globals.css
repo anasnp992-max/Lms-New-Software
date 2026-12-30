@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+:root {
+  --font-cairo: 'Cairo', 'Noto Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
+  --font-jakarta: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html[dir="rtl"] body {
+    font-family: var(--font-cairo), var(--font-jakarta), sans-serif;
+  }
+
+  html[dir="ltr"] body {
+    font-family: var(--font-jakarta), var(--font-cairo), sans-serif;
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono), monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-certificate-only {
+    box-shadow: none !important;
+    border: 2px solid #0f1f4b !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Fyntric Robotics Academy",
+  "description": "Bilingual Arabic and English multi-tenant SaaS platform by Fyntric Tech IT Solutions teaching children aged 7-12 AI, Humanoid Robotics, Computer Vision, Sensors, 3D X-Ray, AR, and VR.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
